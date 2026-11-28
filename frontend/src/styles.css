@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17243b;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(50, 107, 255, 0.24);
+  outline-offset: 2px;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  border: 1px solid #dfe5ef;
+  border-radius: 0.75rem;
+  background: white;
+  padding: 0.65rem 0.8rem;
+  color: #17243b;
+  font-size: 0.875rem;
+}
+
+.button-primary,
+.button-secondary,
+.button-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.button-primary {
+  border: 1px solid #326bff;
+  background: #326bff;
+  color: white;
+}
+
+.button-primary:hover {
+  background: #2257e7;
+}
+
+.button-primary:disabled,
+.button-secondary:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.button-secondary {
+  border: 1px solid #dfe5ef;
+  background: white;
+  color: #33415c;
+}
+
+.button-secondary:hover {
+  border-color: #b7c5df;
+  background: #f8faff;
+}
+
+.button-danger {
+  border: 1px solid #ffe0e3;
+  background: #fff5f5;
+  color: #bd3342;
+}
+
+.button-danger:hover {
+  background: #ffe9eb;
+}
+
+.grid-background {
+  background-image: linear-gradient(rgba(50, 107, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(50, 107, 255, 0.025) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

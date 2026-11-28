@@ -1,0 +1,6 @@
+-r requirements.txt
+numpy>=1.26,<2
+opencv-python-headless>=4.10,<4.12
+insightface>=0.7.3,<1
+onnxruntime>=1.19,<2
+mediapipe>=0.10.14,<1

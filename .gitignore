@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.db
+node_modules/
+frontend/dist/
+backend/data/
+*.onnx
+*.jpg
+*.jpeg
+*.png
